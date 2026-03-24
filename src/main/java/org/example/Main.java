@@ -1,10 +1,29 @@
 package org.example;
 
+import org.example.methodoverriding.Manager1;
+import org.example.tonghoptinhkethua.Manager;
+
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     static void main() {
-        Manager manager = new Manager("LoiNQ", 20, "M001", 20000, "SALE");
+//Bai 1:
+        Manager manager = new Manager("Loi",20,"K24",20000,"Sinh vien");
         manager.introduce();
+
+
+//Bai 2:
+//        Manager manager = new Manager("Loi",254788,20000,"Sinh vien");
+//        manager.display();
+//Bai 3:
+//        CustomerPrinter cupr = new CustomerPrinter();
+//        System.out.println("Phuong thuc 1.");
+//        cupr.print("Loi");
+//        System.out.println("Phuong thuc 2.");
+//        cupr.print("Loi",20);
+//        System.out.println("Phuong thuc 3.");
+//        cupr.print("Loi",20,"HoChiMinh");
+
+
     }
 }

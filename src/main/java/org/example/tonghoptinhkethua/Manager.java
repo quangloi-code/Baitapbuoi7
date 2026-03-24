@@ -1,4 +1,4 @@
-package org.example;
+package org.example.tonghoptinhkethua;
 
 public class Manager extends Employee {
     private String department;
